@@ -5,7 +5,7 @@
 class Citeproc < Formula
   desc ""
   homepage ""
-  version "0.1.8"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
